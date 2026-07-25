@@ -1,0 +1,80 @@
+.education-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.edu-box{
+
+background:#270861;
+
+padding:35px 25px;
+
+border-radius:20px;
+
+text-align:center;
+
+border:2px solid transparent;
+
+transition:.4s;
+
+}
+
+.edu-box:hover{
+
+transform:translateY(-10px);
+
+border-color:#e58ef0;
+
+box-shadow:0 0 25px #e58ef0;
+
+}
+
+.edu-box i{
+
+font-size:50px;
+
+color:#e58ef0;
+
+margin-bottom:20px;
+
+}
+
+.edu-box h3{
+
+font-size:28px;
+
+margin-bottom:10px;
+
+color:#ffffff;
+
+}
+
+.edu-box p{
+
+font-size:17px;
+
+color:#cfcfcf;
+
+margin-bottom:10px;
+
+}
+
+.edu-box span{
+
+color:#e58ef0;
+
+font-weight:600;
+
+font-size:18px;
+
+}body {
+    background-color: #270861;
+    color: white;
+    margin: 0;
+    padding: 0;
+}

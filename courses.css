@@ -1,0 +1,48 @@
+.courses{
+    padding:100px 8%;
+    background:#270861;
+}
+
+.course-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.course-box{
+    background:#270861;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    border:2px solid transparent;
+    transition:.4s;
+}
+
+.course-box:hover{
+    transform:translateY(-10px);
+    border-color:#e58ef0;
+    box-shadow:0 0 20px #e58ef0;
+}
+
+.course-box i{
+    font-size:50px;
+    color:#e58ef0;
+    margin-bottom:20px;
+}
+
+.course-box h3{
+    color:#fff;
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.course-box p{
+    color:#cfcfcf;
+    line-height:1.7;
+}.heading{
+    color: rgb(250, 249, 249);
+}
+
+.heading span{
+    color: #ffffff;
+}
